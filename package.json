@@ -1,35 +1,48 @@
 {
-  "name": "devtinder",
-  "version": "1.0.0",
-  "description": "tinder for devs",
-  "main": "index.js",
-  "scripts": {
-    "start": "node src/app.js",
-    "dev": "nodemon src/app.js"
-  },
-  "keywords": [
-    "nodejs",
-    "javascript"
-  ],
-  "author": "Sakthivel Munusami",
-  "license": "ISC",
-  "dependencies": {
-    "axios": "^1.21.1",
-    "bcrypt": "^6.0.0",
-    "cookie-parser": "^1.4.7",
-    "cors": "^2.8.6",
-    "date-fns": "^4.4.0",
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0",
-    "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.12.1",
-    "node-cron": "^4.6.0",
-    "razorpay": "^2.9.8",
-    "resend": "^6.39.0",
-    "socket.io": "^4.8.4",
-    "validator": "^13.15.35"
-  },
-  "allowScripts": {
-    "bcrypt@6.0.0": true
-  }
+    "name": "devtinder",
+    "version": "1.0.0",
+    "description": "tinder for devs",
+    "main": "dist/app.js",
+    "scripts": {
+        "start": "node dist/app.js",
+        "dev": "tsx watch src/app.ts",
+        "build": "tsc",
+        "typecheck": "tsc --noEmit"
+    },
+    "keywords": [
+        "nodejs",
+        "javascript"
+    ],
+    "author": "Sakthivel Munusami",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^1.21.1",
+        "bcrypt": "^6.0.0",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.6",
+        "date-fns": "^4.4.0",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "jsonwebtoken": "^9.0.3",
+        "mongoose": "^9.12.1",
+        "node-cron": "^4.6.0",
+        "razorpay": "^2.9.8",
+        "resend": "^6.39.0",
+        "socket.io": "^4.8.4",
+        "validator": "^13.15.35"
+    },
+    "allowScripts": {
+        "bcrypt@6.0.0": true
+    },
+    "devDependencies": {
+        "@types/bcrypt": "^6.0.0",
+        "@types/cookie-parser": "^1.4.10",
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.6",
+        "@types/jsonwebtoken": "^9.0.10",
+        "@types/node": "^26.6.12",
+        "@types/validator": "^13.15.11",
+        "tsx": "^4.23.16",
+        "typescript": "^7.1.2"
+    }
 }
